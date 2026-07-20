@@ -1,0 +1,25 @@
+{
+  "name": "hoodiction-market-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Hoodiction Market — a parimutuel prediction market on Robinhood Chain",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:robinhood": "hardhat run scripts/deploy.js --network robinhood",
+    "deploy:robinhoodTestnet": "hardhat run scripts/deploy.js --network robinhoodTestnet",
+    "deploy:hdt:sepolia": "hardhat run scripts/deploy-hdt.js --network sepolia",
+    "deploy:hdt:robinhood": "hardhat run scripts/deploy-hdt.js --network robinhood",
+    "export-abi": "hardhat run scripts/export-abi.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "solc": "^0.8.24"
+  }
+}

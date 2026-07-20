@@ -1,0 +1,9 @@
+{
+  "network": "robinhood",
+  "chainId": 4663,
+  "address": "0x72DE4c2018025d6001B00C45533fde1FA84BB448",
+  "treasury": "0x85Adc96791e7FD4437C5580A18F57E9f0Ffe14cd",
+  "resolver": "0xdB841213Bd8B76caA7B0a0f0146F6d5899C70489",
+  "feeBps": 200,
+  "deployedAt": "2026-07-14T16:07:47.442Z"
+}

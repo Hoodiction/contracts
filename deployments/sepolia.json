@@ -1,0 +1,9 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "address": "0xC7dc3EC1A4438D92BcBe632B653220CE9fB2b954",
+  "treasury": "0x073483eC9F5B47B88bAC86e22CB16CC54BEb7FD9",
+  "resolver": "0x073483eC9F5B47B88bAC86e22CB16CC54BEb7FD9",
+  "feeBps": 200,
+  "deployedAt": "2026-07-14T11:41:39.098Z"
+}
